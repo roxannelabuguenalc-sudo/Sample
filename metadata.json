@@ -1,0 +1,5 @@
+{
+  "name": "ZenPad",
+  "description": "A clean, minimal, and distraction-free notepad application built with React and Tailwind CSS. Features saving, loading, and creating new notes instantly.",
+  "requestFramePermissions": []
+}
